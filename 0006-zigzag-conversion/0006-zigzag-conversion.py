@@ -17,4 +17,4 @@ class Solution:
         for i in range(numRows):
             rows[i] = ''.join(rows[i])
 
-        return ''.join(rows)   
+        return ''.join(rows)  
