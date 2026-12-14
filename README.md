@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/PrashantPKP/DSA-Questions/tree/master/0048-rotate-image) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantPKP/DSA-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/PrashantPKP/DSA-Questions/tree/master/0217-contains-duplicate) |
+| [0485-max-consecutive-ones](https://github.com/PrashantPKP/DSA-Questions/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/PrashantPKP/DSA-Questions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/PrashantPKP/DSA-Questions/tree/master/1929-concatenation-of-array) |
 ## Math
