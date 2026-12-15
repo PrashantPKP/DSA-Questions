@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantPKP/DSA-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/PrashantPKP/DSA-Questions/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/PrashantPKP/DSA-Questions/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/PrashantPKP/DSA-Questions/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/PrashantPKP/DSA-Questions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/PrashantPKP/DSA-Questions/tree/master/1929-concatenation-of-array) |
 ## Math
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/PrashantPKP/DSA-Questions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/PrashantPKP/DSA-Questions/tree/master/0217-contains-duplicate) |
 | [0424-longest-repeating-character-replacement](https://github.com/PrashantPKP/DSA-Questions/tree/master/0424-longest-repeating-character-replacement) |
+| [0645-set-mismatch](https://github.com/PrashantPKP/DSA-Questions/tree/master/0645-set-mismatch) |
 ## Sliding Window
 |  |
 | ------- |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/PrashantPKP/DSA-Questions/tree/master/0217-contains-duplicate) |
+| [0645-set-mismatch](https://github.com/PrashantPKP/DSA-Questions/tree/master/0645-set-mismatch) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -61,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/PrashantPKP/DSA-Questions/tree/master/1929-concatenation-of-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/PrashantPKP/DSA-Questions/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
